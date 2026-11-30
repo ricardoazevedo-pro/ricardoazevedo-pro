@@ -21,31 +21,29 @@ My background is in multimedia and audiovisual, which is why I also build games,
 
 ## Selected Work
 
-
-
 | Project | What it solved |
 |---|---|
 | **Live tenant migration (standalone separation)** | Drove the move of a company to its own Microsoft 365 tenant after it left its corporate group: built and configured the new tenant and migrated 1,500+ users, 20,000+ mailboxes and 15 TB of SharePoint data live in 6 months, with no service disruption. The source tenant had limited permissions and company-specific configurations. |
 | **Entra ID → Exchange Online sync** | PowerShell script mapping directory attributes to dynamic distribution groups, so membership follows the data instead of manual upkeep |
 | **Estate-wide inventory report** | Python tool merging Excel files and databases into a single source of truth on the state of the full hardware estate |
 | **Tenant decommissioning** | Controlled shutdown of tenants inherited from acquired companies |
-| **Game (Unreal Engine, in design)** | My first comercial game, currently in the GDD phase |
+| **Game (Unity, in development)** | My first commercial game, currently in the development phase |
 | **Homelab** | Self-hosted services on Proxmox for hands-on infrastructure work |
-
 
 ---
 
 ## Technical Stack
 
 - **Cloud & Identity:** Azure, Entra ID, Microsoft 365, Exchange Online
-- **Languages:** Python, PowerShell · Bash (working knowledge) · C/C++ (deepening)
+- **Languages:** C#, Python, PowerShell · Bash (working knowledge) · C/C++ (deepening)
+- **Game Dev:** Unity
 - **Infra & Tooling:** Linux, Proxmox, Docker, Git
 
 ---
 
 ## Currently Building
 
-- 🎮 My first comercial game in Unreal Engine (GDD phase)
+- 🎮 My first commercial game in Unity (development phase)
 - 🧠 C/C++ fundamentals
 - 🖥️ Homelab infrastructure
 
